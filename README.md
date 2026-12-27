@@ -75,8 +75,8 @@ controller gains.
 
 | | |
 |---|---|
-| **Laurenz Untiedt** | inductor design script, firmware pre-study, evaluation and plots in this repository |
-| **Team of four** | inductor build, calibration, plant measurement, controller tuning, lab tests, PLECS runs |
+| **Laurenz Untiedt** | inductor design script, winding of one of the two inductors, firmware pre-study, evaluation and plots in this repository |
+| **Team of four** | second inductor, air gap and inductance measurement, calibration, plant measurement, controller tuning, lab tests, PLECS runs |
 | **Provided by the course** | converter board, lab firmware, PLECS base model, cores, litz wire and bobbins, design method |
 
 The code in this repository was written with AI assistance. Course material, datasheets, the lab firmware and the
